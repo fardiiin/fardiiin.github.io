@@ -1,34 +1,68 @@
-# Fardin Islam Mahin — Portfolio
+# Fardin Islam Mahin | Portfolio
 
-Static website for Repository: https://github.com/fardiiin/fardiiin.github.io
+**[Visit my portfolio](https://fardiiin.github.io/)** · [Experience](https://fardiiin.github.io/#experience) · [LinkedIn](https://www.linkedin.com/in/fardin-islam-mahin/)
 
-## Files and placement
+I’m an Industrial & Production Engineering graduate working in procurement and supply chain management. My portfolio brings together my professional experience and analytics projects, from investigating customer cancellations to tracking sales performance.
 
+## Selected projects
 
-```text
-fardiiin.github.io/
-├── index.html         # Complete page and content
-├── style.css          # Responsive layout, light and dark themes
-├── app.js             # Theme selection and project filtering
-├── assets/
-│   ├── avatar.jpg     # Portrait
-│   ├── 02.jpg         # Pizza sales project
-│   ├── 0.jpg          # Coffee sales project
-│   └── 05.jpg         # Customer segmentation project
-├── CNAME              # fardinmahin.me custom domain
-├── .nojekyll          # Serve as plain static files
-└── README.md          # These instructions
+<table>
+  <tr>
+    <td width="32%"><a href="https://github.com/fardiiin/fitly-customer-churn-analysis"><img src="assets/fitly.webp" alt="Fit.ly Customer Churn &amp; Retention Strategy" width="280"></a></td>
+    <td>
+      <a href="https://github.com/fardiiin/fitly-customer-churn-analysis"><strong>Fit.ly Customer Churn &amp; Retention Strategy</strong></a><br>
+      <em>Python · pandas · Matplotlib</em>
+      <p>Which accounts carry a cancellation flag? I compared support resolution times, recorded activity and plan type across 400 accounts to recommend retention experiments.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://github.com/fardiiin/Pizza-Sales-KPIs-Trends-and-Insights"><img src="assets/02.jpg" alt="Pizza Sales KPIs, Trends &amp; Insights" width="280"></a></td>
+    <td>
+      <a href="https://github.com/fardiiin/Pizza-Sales-KPIs-Trends-and-Insights"><strong>Pizza Sales KPIs, Trends &amp; Insights</strong></a><br>
+      <em>PostgreSQL · Power BI</em>
+      <p>I used SQL to calculate revenue and order metrics, then built a dashboard to compare sales trends and product performance.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://github.com/fardiiin/Coffee-Sales-Excel"><img src="assets/0.jpg" alt="Coffee Sales Dashboard" width="280"></a></td>
+    <td>
+      <a href="https://github.com/fardiiin/Coffee-Sales-Excel"><strong>Coffee Sales Dashboard</strong></a><br>
+      <em>Microsoft Excel</em>
+      <p>I combined customer and order records with XLOOKUP and INDEX-MATCH, then built an interactive dashboard with PivotTables, slicers and a timeline.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://github.com/fardiiin/ostad-ds-32/tree/main/Customer_Segmentation_RFM_using_K_Mean_Clustering"><img src="assets/05.jpg" alt="Customer Segmentation" width="280"></a></td>
+    <td>
+      <a href="https://github.com/fardiiin/ostad-ds-32/tree/main/Customer_Segmentation_RFM_using_K_Mean_Clustering"><strong>Customer Segmentation</strong></a><br>
+      <em>Python · pandas · scikit-learn</em>
+      <p>I grouped customers by how recently they bought, how often they ordered and how much they spent, using RFM analysis and K-Means clustering.</p>
+    </td>
+  </tr>
+</table>
+
+## About the website
+
+This single-page portfolio runs on GitHub Pages using HTML, CSS and vanilla JavaScript. Visitors can filter projects by Analytics or Data Visualization and switch between light, dark and system themes. The browser remembers their theme preference.
+
+<details>
+<summary><strong>Local preview and maintenance</strong></summary>
+
+Open [index.html](index.html) in a browser, or run the following command from the repository root with Python 3 installed.
+
+```sh
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Keep these filenames and the assets folder structure intact. ```index.html``` must be at the publishing root.
+Visit [localhost:8000](http://127.0.0.1:8000/). The site requires no build step or package installation.
 
-## Editing and behavior
+| File | Purpose |
+| --- | --- |
+| [index.html](index.html) | Page content, project cards, navigation and contact links |
+| [style.css](style.css) | Responsive layout, typography and color themes |
+| [app.js](app.js) | Project filters, result count and saved theme preference |
+| [assets/](assets/) | Portrait and project covers |
 
-- Edit index.html for text, links, experience, projects, and contact information.
-- Edit style.css for colors, typography, spacing, and responsive layouts.
-- Edit app.js for the project filter and appearance selector.
-- Appearance defaults to the visitor's system setting. An explicit light/dark selection is saved in that browser; choose System to resume automatic switching.
-- Contact opens the visitor's email application. There is no form backend.
-- Project links open the existing GitHub projects.
-- Fonts are loaded from Google Fonts (DM Sans and Space Grotesk), with local sans-serif fallbacks. Images are included locally.
-- No installation, build tools, API keys, Sites account, or server code is required.
+To add a project, copy an existing project card in `index.html`, update both links and the cover image, and set `data-category` to `ml` for Analytics or `bi` for Data Visualization. Update the card numbers, the initial count in `#filter-status` and the project table above.
+
+</details>
