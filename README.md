@@ -8,9 +8,9 @@ I’m an Industrial & Production Engineering graduate working in procurement and
 
 <table>
   <tr>
-    <td width="32%"><a href="https://github.com/fardiiin/ostad-ds-32/tree/main/Digits_recognition_knn"><img src="assets/digits.webp" alt="Handwritten digit recognition" width="280"></a></td>
+    <td width="32%"><a href="https://github.com/fardiiin/handwritten-digit-recognition-knn"><img src="assets/digits.webp" alt="Handwritten digit recognition" width="280"></a></td>
     <td>
-      <a href="https://github.com/fardiiin/ostad-ds-32/tree/main/Digits_recognition_knn"><strong>Handwritten Digit Recognition with KNN</strong></a><br>
+      <a href="https://github.com/fardiiin/handwritten-digit-recognition-knn"><strong>Handwritten Digit Recognition with KNN</strong></a><br>
       <em>Python · scikit-learn · OpenCV</em>
       <p>I used three nearest neighbors to classify MNIST digits with 97.05% test accuracy, then tried the classifier on my own handwriting.</p>
     </td>
@@ -40,9 +40,9 @@ I’m an Industrial & Production Engineering graduate working in procurement and
     </td>
   </tr>
   <tr>
-    <td width="32%"><a href="https://github.com/fardiiin/ostad-ds-32/tree/main/Customer_Segmentation_RFM_using_K_Mean_Clustering"><img src="assets/05.jpg" alt="Customer Segmentation" width="280"></a></td>
+    <td width="32%"><a href="https://github.com/fardiiin/customer-segmentation-rfm-kmeans"><img src="assets/05.jpg" alt="Customer Segmentation" width="280"></a></td>
     <td>
-      <a href="https://github.com/fardiiin/ostad-ds-32/tree/main/Customer_Segmentation_RFM_using_K_Mean_Clustering"><strong>Customer Segmentation</strong></a><br>
+      <a href="https://github.com/fardiiin/customer-segmentation-rfm-kmeans"><strong>Customer Segmentation</strong></a><br>
       <em>Python · pandas · scikit-learn</em>
       <p>I grouped customers by how recently they bought, how often they ordered and how much they spent, using RFM analysis and K-Means clustering.</p>
     </td>
